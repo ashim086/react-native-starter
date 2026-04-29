@@ -33,7 +33,7 @@ export default function ProfileScreen() {
 
   return (
     <ScrollView
-      style={{ backgroundColor: theme.cream }}
+      style={{ backgroundColor: theme.card }}
       contentContainerStyle={{ paddingBottom: insets.bottom + 100 }}
       showsVerticalScrollIndicator={false}
     >

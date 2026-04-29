@@ -39,7 +39,7 @@ export default function ConversationScreen() {
       <View
         style={{
           paddingTop: insets.top + 8,
-          backgroundColor: theme.cream,
+          backgroundColor: theme.card,
           flexDirection: "row",
           alignItems: "center",
           paddingHorizontal: 12,
@@ -80,7 +80,7 @@ export default function ConversationScreen() {
                 borderRadius: 6,
                 backgroundColor: "#22c55e",
                 borderWidth: 2,
-                borderColor: theme.cream,
+                borderColor: theme.card,
               }}
             />
           )}

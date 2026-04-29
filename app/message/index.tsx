@@ -17,7 +17,7 @@ export default function MessageScreen() {
   const insets = useSafeAreaInsets();
 
   return (
-    <View style={{ flex: 1, backgroundColor: theme.cream }}>
+    <View style={{ flex: 1, backgroundColor: theme.card }}>
       <MessageTopBar insets={insets} />
       <MessageSearchBar />
       <ScrollView

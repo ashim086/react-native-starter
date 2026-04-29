@@ -8,7 +8,7 @@ type Props = { insets: EdgeInsets };
 export function MessageTopBar({ insets }: Props) {
   return (
     <View
-      style={{ paddingTop: insets.top + 12, backgroundColor: theme.cream }}
+      style={{ paddingTop: insets.top + 12, backgroundColor: theme.card }}
       className="flex-row items-center justify-between px-5 pb-4"
     >
       <Text style={{ color: theme.text, fontSize: 22, fontWeight: "700", letterSpacing: -0.5 }}>

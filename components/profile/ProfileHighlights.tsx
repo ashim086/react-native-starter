@@ -46,7 +46,7 @@ export function ProfileHighlights({ highlights }: Props) {
             width: 62,
             height: 62,
             borderRadius: 31,
-            backgroundColor: theme.cream,
+            backgroundColor: theme.card,
             alignItems: "center",
             justifyContent: "center",
             borderWidth: 1.5,

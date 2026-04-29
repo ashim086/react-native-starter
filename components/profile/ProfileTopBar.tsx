@@ -10,7 +10,7 @@ export function ProfileTopBar({ username }: Props) {
   const insets = useSafeAreaInsets();
   return (
     <View
-      style={{ paddingTop: insets.top + 12, backgroundColor: theme.cream }}
+      style={{ paddingTop: insets.top + 12, backgroundColor: theme.card }}
       className="flex-row items-center justify-between px-5 pb-3"
     >
       <Text style={{ color: theme.text, fontSize: 22, fontWeight: "700", letterSpacing: -0.5 }}>

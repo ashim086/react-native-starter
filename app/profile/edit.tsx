@@ -16,7 +16,7 @@ export default function EditProfileScreen() {
 
   return (
     <ScrollView
-      style={{ backgroundColor: theme.cream }}
+      style={{ backgroundColor: theme.card }}
       contentContainerStyle={{ paddingBottom: insets.bottom + 40 }}
       showsVerticalScrollIndicator={false}
     >

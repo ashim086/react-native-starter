@@ -1,6 +1,9 @@
 import { Ionicons } from "@expo/vector-icons";
+import { styled } from "nativewind";
 import { TouchableOpacity, View } from "react-native";
 import { theme } from "@/constants/theme";
+
+const StyledIonicons = styled(Ionicons);
 
 const GRID_COLORS = [
   "#E8E4FB", "#F9E8E8", "#E8F4FB",
@@ -16,34 +19,35 @@ export function ProfileGrid() {
         style={{ borderColor: theme.border }}
       >
         <View
-          style={{
-            paddingTop: 12,
-            borderTopWidth: 2,
-            borderColor: theme.text,
-            marginTop: -1,
-          }}
+          className="pt-3 border-t-2 -mt-px"
+          style={{ borderColor: theme.text }}
         >
-          <Ionicons name="grid" size={22} color={theme.text} />
+          <StyledIonicons
+            name="grid"
+            size={22}
+            className={`text-[${theme.text}]`}
+          />
         </View>
       </View>
 
       {/* Grid */}
-      <View
-        style={{ flexDirection: "row", flexWrap: "wrap", gap: 2, marginTop: 8 }}
-      >
+      <View className="flex-row flex-wrap mt-2 -mx-[1px]">
         {GRID_COLORS.map((color, i) => (
           <TouchableOpacity
             key={i}
             activeOpacity={0.85}
-            style={{
-              width: "33.2%",
-              aspectRatio: 1,
-              backgroundColor: color,
-              alignItems: "center",
-              justifyContent: "center",
-            }}
+            className="w-1/3 p-[1px]"
           >
-            <Ionicons name="image-outline" size={28} color="#C7C7CC" />
+            <View
+              className="aspect-square items-center justify-center"
+              style={{ backgroundColor: color }}
+            >
+              <StyledIonicons
+                name="image-outline"
+                size={28}
+                className="text-[#C7C7CC]"
+              />
+            </View>
           </TouchableOpacity>
         ))}
       </View>

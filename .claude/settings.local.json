@@ -4,7 +4,10 @@
       "Bash(awk '{print $NF}')",
       "Bash(pnpm add *)",
       "Bash(del *)",
-      "Bash(npx @react-native-reusables/cli@latest init)"
+      "Bash(npx @react-native-reusables/cli@latest init)",
+      "Bash(grep -E \"\\\\.\\(tsx?|json\\)$\")",
+      "Bash(xargs grep *)",
+      "Bash(npx expo *)"
     ]
   }
 }

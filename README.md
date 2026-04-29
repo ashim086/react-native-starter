@@ -48,6 +48,45 @@ To learn more about developing your project with Expo, look at the following res
 - [Expo documentation](https://docs.expo.dev/): Learn fundamentals, or go into advanced topics with our [guides](https://docs.expo.dev/guides).
 - [Learn Expo tutorial](https://docs.expo.dev/tutorial/introduction/): Follow a step-by-step tutorial where you'll create a project that runs on Android, iOS, and the web.
 
+## Notes: Nativewind className support
+
+- `className` works out of the box on React Native core components (e.g., `View`, `Text`, `Pressable`, `FlatList`, `TouchableOpacity`).
+- Some third-party components do not accept `className` directly (e.g., `SafeAreaView` from `react-native-safe-area-context`, icon components).
+- If a component does not support `className`, either:
+  - Wrap it with `styled()` from `nativewind` and keep using `className`, or
+  - Use the `style` prop directly for that component.
+
+Example: wrapping third-party components with `styled()`
+
+```tsx
+import { Ionicons } from "@expo/vector-icons";
+import { SafeAreaView } from "react-native-safe-area-context";
+import { styled } from "nativewind";
+
+const StyledSafeAreaView = styled(SafeAreaView);
+const StyledIonicons = styled(Ionicons);
+
+export function Screen() {
+  return (
+    <StyledSafeAreaView className="flex-1 bg-white" edges={["top"]}>
+      <StyledIonicons name="grid" size={20} className="text-gray-900" />
+    </StyledSafeAreaView>
+  );
+}
+```
+
+Example: using `style` when you do not want to wrap
+
+```tsx
+import { SafeAreaView } from "react-native-safe-area-context";
+
+export function Screen() {
+  return (
+    <SafeAreaView style={{ flex: 1, backgroundColor: "#ffffff" }}>{/* content */}</SafeAreaView>
+  );
+}
+```
+
 ## Join the community
 
 Join our community of developers creating universal apps.

@@ -1,5 +1,4 @@
 export const theme = {
-  cream:   "#FAF7F2",
   card:    "#FFFFFF",
   primary: "#6366f1",
   text:    "#1C1C1E",
